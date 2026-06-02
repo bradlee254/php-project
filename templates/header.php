@@ -5,13 +5,16 @@
         .brand{
             background: #cbb09c !important;
         }
+        .brand-text{
+            color: #cbb09c !important;
+        }
     </style>
 </head>
-<body class="gray lighten-4">
+<body class="grey lighten-4">
 
     <nav class="white z-depth-0">
         <div class="container">
-            <a href="#" class="brand-logo brand-text"> Bashir Pizza</a>
+            <a href="#" class="brand-logo brand-text"> Bashir's Pizza</a>
             <ul id="nav-mobile" class="right">
                 <li><a href="#" class="btn brand z-depth-0"> add  pizza</a></li>
             </ul>
