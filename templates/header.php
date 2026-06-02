@@ -13,7 +13,7 @@
         <div class="container">
             <a href="#" class="brand-logo brand-text"> Bashir Pizza</a>
             <ul id="nav-mobile" class="right">
-                <li><a href="#" class="btn brand z-depth-0"> add a pizza</a></li>
+                <li><a href="#" class="btn brand z-depth-0"> add  pizza</a></li>
             </ul>
         </div>
     </nav>
